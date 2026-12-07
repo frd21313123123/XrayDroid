@@ -55,7 +55,7 @@ Hysteria2, TUIC и AnyTLS проверены против sing-box 1.14, ост�
 
 ## Установка
 
-Готовый APK собирается в GitHub Actions: вкладка **Actions → Android APK → Artifacts**. Каждый push в `main` (в том числе слияние PR) собирает APK и публикует новый релиз во вкладке **Releases**. Версия: `<версия из Cargo.toml>-build.<номер запуска>`, например `0.2.0-build.42`.
+После push в `main` (в том числе слияния PR) готовый APK можно скачать во вкладке **Releases**. APK из pull request или ручного запуска доступен три дня в **Actions → Android APK → нужный запуск → Artifacts**. Версия имеет вид `<версия из Cargo.toml>-build.<номер запуска>`, например `0.2.0-build.42`.
 
 ### Автообновление
 
