@@ -63,9 +63,12 @@ jobs:
         run: cp android/app/build/outputs/apk/release/app-release.apk "$APK"
 
       - uses: actions/upload-artifact@v4
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
         with:
           name: XrayDroid-apk
           path: ${{ env.APK }}
+          retention-days: 3
+          if-no-files-found: error
 
       - name: Публикация релиза (только push в main)
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
